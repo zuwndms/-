@@ -1,0 +1,9 @@
+{
+  "name": "luckysheep",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "sheep-wishes", "database_id": "여기에-Database-ID-붙여넣기" }
+  ]
+}
