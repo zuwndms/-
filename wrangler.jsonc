@@ -4,6 +4,6 @@
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public" },
   "d1_databases": [
-    { "binding": "DB", "database_name": "sheep-wishes", "database_id": "여기에-Database-ID-붙여넣기" }
+    { "binding": "DB", "database_name": "sheep-wishes", "database_id": "32387ff3-dd9f-4d2a-ae14-a35fbd3461c5" }
   ]
 }
